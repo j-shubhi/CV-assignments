@@ -1,0 +1,74 @@
+{
+    "intrinsic_parameters": {
+        "focal_length": [
+            0.0,
+            0.0
+        ],
+        "skew": 0.0,
+        "principal_point": [
+            0.0,
+            0.0
+        ]
+    },
+    "extrinsic_parameters": [
+        {
+            "image_id": 1,
+            "rotation_matrix": [
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "translation_vector": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "image_id": 2,
+            "rotation_matrix": [
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "translation_vector": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        }
+    ],
+    "radial_distortion_coefficients": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "reprojection_errors": {
+        "mean_error": 0.0,
+        "std_dev": 0.0
+    }
+}
